@@ -1,0 +1,48 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Compile GLUT Project",
+            "type": "shell",
+            "command": "g++",
+            "args": [
+                "-g",
+                "-std=c++11",
+                "${workspaceFolder}/main.cpp",
+                "${workspaceFolder}/src/core/Camera.cpp",
+                "${workspaceFolder}/src/core/Game.cpp",
+                "${workspaceFolder}/src/scenes/Room.cpp",
+                "${workspaceFolder}/src/entities/Item.cpp",
+                "${workspaceFolder}/src/render/Text.cpp",
+                "${workspaceFolder}/object/Bed.cpp",
+                "${workspaceFolder}/object/Chair.cpp",
+                "${workspaceFolder}/object/Key.cpp",
+                "${workspaceFolder}/object/Shelf.cpp",
+                "${workspaceFolder}/object/Sofa.cpp",
+                "${workspaceFolder}/object/Table.cpp",
+                "${workspaceFolder}/object/TV.cpp",
+                "-I", "${workspaceFolder}/include",
+                "-I", "${workspaceFolder}",
+                "-L", "${workspaceFolder}/lib/x64",
+                "-lfreeglut",
+                "-lopengl32",
+                "-lglu32",
+                "-lwinmm",
+                "-lgdi32",
+                "-o",
+                "${workspaceFolder}/game.exe"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "shared"
+            },
+            "problemMatcher": "$gcc"
+        }
+    ]
+}
